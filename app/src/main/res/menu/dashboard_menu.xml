@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_add_medicine"
+        android:icon="@drawable/ic_add"
+        android:title="@string/menu_add_medicine"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_filter_low_stock"
+        android:checkable="true"
+        android:icon="@drawable/ic_filter"
+        android:title="@string/menu_filter_low_stock"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_strip_scanner"
+        android:title="@string/menu_strip_scanner"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_profile"
+        android:title="@string/menu_profile"
+        app:showAsAction="never" />
+
+</menu>

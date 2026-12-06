@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_mark_taken"
+        android:title="@string/menu_mark_taken" />
+
+    <item
+        android:id="@+id/action_snooze"
+        android:title="@string/menu_snooze" />
+
+    <item
+        android:id="@+id/action_skip"
+        android:title="@string/menu_skip_dose" />
+
+</menu>
